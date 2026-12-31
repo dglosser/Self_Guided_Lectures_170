@@ -63,6 +63,8 @@ Citation details are in [CITATION.cff](CITATION.cff). On GitHub, the
 > Glosser, D. (2026). *Self-Guided Lectures for Introductory Materials Science*
 > [Open educational resource]. https://github.com/dglosser/Self_Guided_Lectures_170
 
+A paper describing these lectures is in preparation for the Journal of Open Source Education (see `paper/`).
+
 ## License
 
 This project uses two licenses:

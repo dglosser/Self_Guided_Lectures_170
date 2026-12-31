@@ -61,6 +61,7 @@ EXCLUDED_DIRS = {
     "template",
     "templates",
     "node_modules",
+    "paper",
 }
 
 # Files never treated as a lecture (matched case-insensitively).
