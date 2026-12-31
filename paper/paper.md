@@ -35,7 +35,7 @@ The ten lectures follow the order of a first course in materials science. Each o
 
 | Lecture | Topic | Central relationship |
 |---|---|---|
-| Bond energy | Interatomic forces and the bond-energy curve | $E_N = -A/r + B/r^n$ |
+| 2s | Interatomic forces and the bond-energy curve | $E_N = -A/r + B/r^n$ |
 | 3s | Theoretical density of an FCC metal | $\rho = nA/(V_C N_A)$, with $a = 2R\sqrt{2}$ |
 | 3bs | Miller indices and interplanar spacing | $d_{hkl} = a/\sqrt{h^2+k^2+l^2}$ |
 | 4s | Polymer molecular weight | $\bar{M}_n = \sum x_i M_i$, $\bar{M}_w = \sum w_i M_i$, $DP = \bar{M}_n/m$ |
