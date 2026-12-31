@@ -50,6 +50,16 @@
   <h1>Theoretical density — from atoms to g/cm³</h1>
   <p class="sub">How dense should copper be, predicted from nothing but its crystal structure, atomic radius, and atomic mass? Build the density of a single unit cell step by step — then solve for it yourself.</p>
 
+  <section class="card" aria-labelledby="objectives-heading" style="margin-bottom:14px">
+    <h3 id="objectives-heading">Learning objectives</h3>
+    <p style="margin-bottom:4px">By the end of this lecture you should be able to:</p>
+    <ul class="defs" style="margin-bottom:0">
+      <li>Calculate the number of atoms that belong to one face-centered cubic (FCC) unit cell.</li>
+      <li>Calculate the lattice parameter (the cube edge length) of an FCC metal from its atomic radius.</li>
+      <li>Calculate the theoretical density of a metal from its crystal structure, atomic radius and atomic mass, and compare it with the measured value.</li>
+    </ul>
+  </section>
+
   <div class="stage">
     <div class="canvaswrap">
       <canvas id="cv" width="720" height="470" role="img" aria-label="Isometric diagram of a face-centered cubic copper unit cell"></canvas>
@@ -154,7 +164,7 @@ const stages=[
    <p>You predicted <b style="color:var(--navy)">ρ ≈ 8.9 g/cm³</b>. The measured density of copper is <b>8.96 g/cm³</b> — agreement within about 1%.</p>
    <ul class="defs">
      <li>From just the <b>structure</b> (FCC), the <b>atomic radius</b>, and the <b>atomic mass</b>, you predicted a bulk property.</li>
-     <li>The small gap comes from real-world vacancies and defects (which lower the real density) plus rounding.</li>
+     <li>The small gap comes mostly from rounding: R = 0.128 nm is a rounded value, and the cell volume depends on R&sup3;, so a small error in R becomes about three times larger in &rho;. Vacancies (missing atoms) are not the cause: they would make the real density lower than the prediction, not higher.</li>
    </ul>
    <p>This is the hard-sphere unit-cell model — the workhorse of Chapter 3.</p>`}
 ];

@@ -57,6 +57,17 @@
   <h1>The lever rule: how much of each phase</h1>
   <p class="sub">In a two-phase field the liquid and solid have different compositions. The lever rule tells you how much of each is present.</p>
 
+  <section class="card" aria-labelledby="objectives-heading" style="margin-bottom:14px">
+    <h3 id="objectives-heading">Learning objectives</h3>
+    <p style="margin-bottom:4px">By the end of this lecture you should be able to:</p>
+    <ul class="defs" style="margin-bottom:0">
+      <li>Identify the compositions of the liquid and solid phases by reading a tie line on a phase diagram.</li>
+      <li>Calculate the mass fractions of liquid and solid using the lever rule.</li>
+      <li>Explain why the fraction of each phase uses the opposite arm of the tie line.</li>
+      <li>Predict how the amount of solid changes as the alloy cools.</li>
+    </ul>
+  </section>
+
   <div class="stage">
     <div class="canvaswrap">
       <canvas id="cv" width="720" height="440" role="img" aria-label="Copper–nickel phase diagram with a tie line and lever-rule construction."></canvas>
@@ -96,7 +107,7 @@ let solved={R:false,L:false,A:false};
 const solText={
  R:'Drop the <b>left</b> (liquidus) end of the tie line straight down to the axis: it sits at <b>32 wt% Ni</b>. (The right, solidus end reads C<sub>&alpha;</sub> = 43 the same way.)',
  L:'W<sub>L</sub> = (C<sub>&alpha;</sub> &minus; C<sub>0</sub>)/(C<sub>&alpha;</sub> &minus; C<sub>L</sub>) = (43 &minus; 35)/(43 &minus; 32) = 8/11 = <b>0.727</b>. (far arm &divide; whole tie line)',
- A:'W<sub>&alpha;</sub> = (C<sub>0</sub> &minus; C<sub>L</sub>)/(C<sub>&alpha;</sub> &minus; C<sub>L</sub>) = (35 &minus; 32)/10 = 3/10 = <b>0.30</b>. (near arm &divide; length, or 1 &minus; W<sub>L</sub>)'
+ A:'W<sub>&alpha;</sub> = (C<sub>0</sub> &minus; C<sub>L</sub>)/(C<sub>&alpha;</sub> &minus; C<sub>L</sub>) = (35 &minus; 32)/(43 &minus; 32) = 3/11 = <b>0.273</b>. (near arm &divide; whole tie line, or 1 &minus; W<sub>L</sub>)'
 };
 const stageKey=st=>({3:'R',4:'L',5:'A'})[st]||null;
 
@@ -123,7 +134,7 @@ const stages=[
    <p>Before your alloy, watch the method on a different point of the same diagram (tie line drawn at left: C<sub>L</sub>&nbsp;=&nbsp;50, C<sub>&alpha;</sub>&nbsp;=&nbsp;58, C<sub>0</sub>&nbsp;=&nbsp;52). Reveal one step at a time:</p>
    <div class="exwork" id="exWork" aria-live="polite"></div>
    <div class="nav" style="justify-content:flex-start"><button id="exNext">Reveal next step ▸</button><button class="ghost" id="exReset" aria-label="Reset the worked example">Reset</button></div>
-   <p class="footnote">Different alloy, different tie-line length (8, not 10) — just to show the recipe. You'll do your own alloy next.</p>`},
+   <p class="footnote">Different alloy, different tie-line length (8, not 11) — just to show the recipe. You'll do your own alloy next.</p>`},
  {html:`<h3>Your turn — read the tie line off the diagram</h3>
    <p>Your alloy is Cu&ndash;35 wt% Ni. At <b>1250&nbsp;&deg;C</b> the tie line is drawn across the lens (left), its ends marked on the liquidus and solidus with drop-lines to the axis.</p>
    <p>Read the <b>liquid</b> composition — the <b>left</b> (liquidus) end — off the composition axis:</p>
@@ -140,7 +151,7 @@ const stages=[
    <div id="hintL"></div>`},
  {html:`<h3>Your turn — fraction of solid W<sub>&alpha;</sub></h3>
    <p>Same tie line, the <b>near</b> arm this time (or just 1 &minus; W<sub>L</sub>).</p>
-   <div class="eq">W<sub>&alpha;</sub> = (C<sub>0</sub> &minus; C<sub>L</sub>) / (C<sub>&alpha;</sub> &minus; C<sub>L</sub>) = (35 &minus; 32) / 10</div>
+   <div class="eq">W<sub>&alpha;</sub> = (C<sub>0</sub> &minus; C<sub>L</sub>) / (C<sub>&alpha;</sub> &minus; C<sub>L</sub>) = (35 &minus; 32) / (43 &minus; 32)</div>
    <label class="sr-only" for="ansA">Fraction of solid alpha W_alpha, a number between 0 and 1</label>
    <div class="answer-row"><span class="unit">W<sub>&alpha;</sub> =</span><input type="number" id="ansA" step="0.05" min="0" max="1" placeholder="?"><button id="checkA">Check</button></div>
    <div class="feedback" id="fbA" aria-live="polite"></div>

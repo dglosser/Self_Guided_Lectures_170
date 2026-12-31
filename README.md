@@ -1,141 +1,83 @@
-# Self_Guided_Lectures_170
+# Self-Guided Lectures for Introductory Materials Science
 
-Materials science and engineering supplemental self guided lectures/problems
+This repo consists of ten short, interactive lectures that walk students through worked problems in
+introductory materials science. Each one is a single web page. Students step
+through a problem with a live diagram, enter their own answers, and get feedback
+on common mistakes. After two wrong tries they can ask to see the working.
 
-`index.html` is **generated** — do not edit it by hand. `build_index.py` scans the
-repo, reads metadata out of each lecture file, and rewrites the index. A GitHub
-Action reruns it on every push.
+**Start here: [open the live site](https://dglosser.github.io/Self_Guided_Lectures_170/)**
 
----
+The lectures were made for ENGR 170 Introduction to Materials Science and Engineering at Western Washington University.
 
-## Adding a lecture
+## Who it is for
 
-1. Copy `template/lecture-template.html` to a new file in the repo root.
-2. Name it so the filename carries the number — `lecture7_phase-diagrams.html`
-   or `L07_phase-diagrams.html`, either works.
-3. Fill in the three meta tags at the top of the `<head>`.
-4. Commit and push. The index rebuilds itself.
+- **Students** in a first or second year engineering program who are taking an
+  introductory materials science course.
+- **Instructors** who want ready-made pre-class, in-class or homework problems.
+  See the [instructor guide](docs/INSTRUCTOR_GUIDE.md).
 
-### The metadata convention
+## How to use it
 
-Each lecture declares its own place in the index. Two mechanisms, in this order
-of precedence:
+**Online:** open the [live site](https://dglosser.github.io/Self_Guided_Lectures_170/) and pick a lecture. There is nothing to
+install and no account to create.
 
-**Primary — meta tags in the `<head>`:**
+**Offline:** download this repo (green **Code** button, then **Download ZIP**),
+unzip it, and open `index.html` in a web browser.
 
-```html
-<meta name="lecture-number" content="7">
-<meta name="lecture-title" content="Phase Diagrams I">
-<meta name="lecture-topic" content="Crystal structure and defects">
-```
+Within a lecture, use **Next** and **Back** to move between steps. On steps that
+ask for an answer, type a number and press **Check**. The next step unlocks once
+the answer is right or the working has been shown. Have a calculator handy.
 
-`lecture-number` is digits, optionally with a single letter suffix (`7`, `07`,
-`7a`). `lecture-topic` is optional — it becomes the one-line description under
-the link. Leave it out and the entry is just number + title.
+## Lectures
 
-**Fallback — the filename.** The pattern is *(the word "lecture" in some form)*
-+ *number* + *optional letter* + *optional slug*. All of these work:
+The number matches the course lecture each one supports. The "s" means
+"supplement", so 3bs goes with Lecture 3b.
 
-```
-L07_phase-diagrams.html          -> 7,  "Phase Diagrams"
-L07a_phase-diagrams.html         -> 7a
-lecture3s_density-solver.html    -> 3s, "Density Solver"
-lecture 2s bond-energy-solver.html -> 2s, "Bond Energy Solver"
-Lecture-12.html                  -> 12
-```
+| No. | Lecture | Topic | What students do |
+| --- | --- | --- | --- |
+| 2s | [The Bond-Energy Curve](https://dglosser.github.io/Self_Guided_Lectures_170/bond-energy-solver.html) | Atomic bonding | Combine attraction and repulsion into the energy curve of a sodium-chlorine ion pair, then solve for the repulsive energy. |
+| 3s | [Theoretical Density](https://dglosser.github.io/Self_Guided_Lectures_170/lecture3s_density-solver.html) | Crystal structure | Count the atoms in a copper unit cell and predict the density of the metal. |
+| 3bs | [Miller Indices](https://dglosser.github.io/Self_Guided_Lectures_170/lecture3bs_miller-planes.html) | Crystal planes | Name a plane in a cubic crystal and calculate the spacing between parallel planes. |
+| 4s | [Molecular Weight of a Polymer](https://dglosser.github.io/Self_Guided_Lectures_170/lecture4s_molecular-weight.html) | Polymers | Compute two molecular-weight averages and the average chain length of a polypropylene sample. |
+| 5s | [Equilibrium Vacancy Concentration](https://dglosser.github.io/Self_Guided_Lectures_170/lecture5s_vacancy-concentration.html) | Point defects | Calculate how many lattice sites are empty in copper at 1000 °C. |
+| 6s | [Carburizing](https://dglosser.github.io/Self_Guided_Lectures_170/lecture6s_carburizing.html) | Diffusion | Find the carbon concentration below the surface of a steel gear after 10 hours. |
+| 7s | [Reading a Stress–Strain Curve](https://dglosser.github.io/Self_Guided_Lectures_170/lecture7s_stress-strain.html) | Mechanical properties | Read stiffness, yield strength, tensile strength and ductility off one curve. |
+| 8s | [Hall–Petch](https://dglosser.github.io/Self_Guided_Lectures_170/lecture8s_hall-petch.html) | Strengthening | Fit the line relating grain size to yield strength, then predict the strength at a new grain size. |
+| 9s | [Fracture Toughness and Critical Crack Size](https://dglosser.github.io/Self_Guided_Lectures_170/lecture9s_fracture-toughness.html) | Failure | Find the crack size that causes sudden fracture, and see how an overload shrinks it. |
+| 10s | [The Lever Rule](https://dglosser.github.io/Self_Guided_Lectures_170/lecture10s_lever-rule.html) | Phase diagrams | Read a tie line on the copper–nickel phase diagram and calculate how much liquid and solid are present. |
 
-`L`, `lec`, `lect`, and `lecture` are all accepted, case-insensitively, and the
-separator can be `_`, `-`, a space, or nothing. The slug becomes the title with
-hyphens and underscores turned into spaces and title-cased.
+## Prerequisites
 
-Something has to say "lecture" before the digits — otherwise every file with a
-number in its name would get swept into the index. `Lattice_notes.html` and
-`lecture-notes.html` both correctly fail to match and go to Unfiled.
+- Algebra, including rearranging an equation to solve for an unknown.
+- Scientific notation, exponents, square roots, and the slope of a line.
+- First-term college chemistry: atoms, ions, moles, and atomic mass.
+- Basic unit conversion (nm to cm, mm to m, °C to K).
 
-**Title fallback order:** `lecture-title` meta → `<title>` → filename slug.
+No calculus or programming is needed.
 
-**Neither?** The file is *not* dropped. It appears in an **Unfiled** section at
-the bottom of the index, and `build_index.py` prints a warning naming the file.
-That's the signal to add a meta tag.
+## How to cite
 
-Gaps in the numbering are fine and are never flagged — add lectures as you write
-them.
+Citation details are in [CITATION.cff](CITATION.cff). On GitHub, the
+**Cite this repository** button generates APA and BibTeX entries from that file.
 
-### Renaming vs. tagging
+> Glosser, D. (2026). *Self-Guided Lectures for Introductory Materials Science*
+> [Open educational resource]. https://github.com/dglosser/Self_Guided_Lectures_170
 
-You never have to rename a file. A file whose name doesn't fit the pattern just
-needs a `lecture-number` meta tag; the tag always wins over the filename.
+## License
 
----
+This project uses two licenses:
 
-## Running the build by hand
+| What | License | File |
+| --- | --- | --- |
+| Lecture content: text, problems, diagrams, and the documentation in this repo | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [LICENSE](LICENSE) |
+| Code: `build_index.py`, the GitHub Actions workflow, and the HTML, CSS and JavaScript that run the lectures and template | [MIT](https://opensource.org/license/mit) | [LICENSE-CODE](LICENSE-CODE) |
 
-From the repo root, in Windows Terminal / PowerShell:
+You may share and adapt both, including commercially. For lecture content, give
+credit, link to the license, and say if you made changes. For code, keep the
+copyright and license notice.
 
-```
-py build_index.py
-```
+## Maintaining and contributing
 
-(Use `py`, not `python` — on this machine `python` hits the Microsoft Store
-alias stub.) It prints how many lectures it found, the numbers, and any
-warnings. You are never blocked on the Action working.
-
-### What the script does and doesn't do
-
-- Scans the repo root and one level of subdirectories for `*.html`.
-- Skips `index.html` itself and anything under `.git/`, `.github/`, `assets/`,
-  `img/`, `images/`, `css/`, `js/`, `template/`, `templates/`, `node_modules/`.
-- Standard library only — no pip install, ever.
-- Overwrites `index.html`. It writes nothing else and deletes nothing.
-- Output is **deterministic**: no timestamps, no "generated on" line, no random
-  ordering. Two runs with no file changes produce a byte-identical file. That is
-  deliberate — the Action commits only when `index.html` changes, and a
-  timestamp would mean a commit on every push forever.
-- Exits non-zero only on a real error (unreadable file, can't write the index).
-  A missing meta tag is a warning, not a failure.
-
----
-
-## The GitHub Action
-
-`.github/workflows/build-index.yml` runs on every push to `main`, and can also
-be triggered by hand from the **Actions** tab (`workflow_dispatch`). It checks
-out the repo, runs `python build_index.py`, and commits `index.html` with the
-message `Rebuild lecture index` — only if the file actually changed.
-
-Two things in that file that look optional and are not:
-
-- `permissions: contents: write` on the job. Without it the push step fails with
-  a 403. This is the most common way this workflow breaks.
-- The comment about loops. The workflow commits to the repo that triggers it,
-  which is safe **only** because commits pushed with the default `GITHUB_TOKEN`
-  do not trigger further workflow runs. If anyone ever swaps in a Personal
-  Access Token or a deploy key to "fix" something, every rebuild commit starts
-  another run — an infinite loop.
-
----
-
-## GitHub Pages
-
-If this repo is (or becomes) a GitHub Pages site:
-
-- Pages serves `index.html` from the repo root on the default branch by default,
-  so the generated index is automatically the landing page.
-- Every link in the index is **relative** (`L07_phase-diagrams.html`), never an
-  absolute local path. `build_index.py` only ever emits relative paths, with
-  spaces and special characters percent-encoded.
-- Anything a lecture loads — images, CSV or JSON data, fonts — must be committed
-  to the repo too. A lecture that pulls a file from the local disk
-  (`C:\Users\...`) or from a OneDrive link renders blank for students. Keep
-  assets in the repo and reference them relatively.
-
----
-
-
-
-- Exclude the `.git` folder from OneDrive sync, or
-- Move the repo outside the OneDrive tree. A git repo already has GitHub as its
-  backup; OneDrive is redundant for it.
-
-Nothing has been moved. This note exists so the symptom is recognizable if it
-ever shows up.
+To add a lecture or rebuild the index, see
+[docs/MAINTAINING.md](docs/MAINTAINING.md). To report an error or suggest a
+change, [open an issue](https://github.com/dglosser/Self_Guided_Lectures_170/issues).

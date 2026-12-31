@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these lectures, please cite them as below."
+type: software
+title: "Self-Guided Lectures for Introductory Materials Science"
+authors:
+  - family-names: Glosser
+    given-names: Deborah
+    affiliation: "Western Washington University"
+    orcid: "https://orcid.org/0000-0001-8085-5129"
+url: "https://dglosser.github.io/Self_Guided_Lectures_170/"
+repository-code: "https://github.com/dglosser/Self_Guided_Lectures_170"
+# Licenses: CC-BY-4.0 for lecture content (LICENSE), MIT for code (LICENSE-CODE).
+# Not given as a "license" field, because CFF reads two licenses as "either one".

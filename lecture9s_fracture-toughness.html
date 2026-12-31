@@ -52,6 +52,17 @@
   <h1>Fracture toughness &amp; the critical crack</h1>
   <p class="sub">A crack concentrates stress at its tip. When it grows to a critical size, the part snaps without warning. Find that size.</p>
 
+  <section class="card" aria-labelledby="objectives-heading" style="margin-bottom:14px">
+    <h3 id="objectives-heading">Learning objectives</h3>
+    <p style="margin-bottom:4px">By the end of this lecture you should be able to:</p>
+    <ul class="defs" style="margin-bottom:0">
+      <li>Explain how applied stress and crack length together determine when a part fractures.</li>
+      <li>Calculate the critical crack size from fracture toughness, applied stress and a geometry factor.</li>
+      <li>Predict how the critical crack size changes when the applied stress increases.</li>
+      <li>Determine whether a part with a known flaw size is safe at a given stress.</li>
+    </ul>
+  </section>
+
   <div class="stage">
     <div class="canvaswrap">
       <canvas id="cv" width="720" height="440" role="img" aria-label="Diagram of a cracked plate under tension"></canvas>
@@ -174,7 +185,7 @@ function drawPlate(){
  ctx.font='bold 14px Cambria'; ctx.fillText('2a',cx,dy+18);
  // tension arrows
  ctx.strokeStyle=CSS.slate; ctx.fillStyle=CSS.slate; ctx.lineWidth=2.4;
- const arrow=(ax,ay,dir)=>{ ctx.beginPath(); ctx.moveTo(ax,ay); ctx.lineTo(ax,ay+dir*32); ctx.stroke(); ctx.beginPath(); ctx.moveTo(ax,ay); ctx.lineTo(ax-6,ay+dir*10); ctx.lineTo(ax+6,ay+dir*10); ctx.closePath(); ctx.fill(); };
+ const arrow=(ax,ay,dir)=>{ ctx.beginPath(); ctx.moveTo(ax,ay); ctx.lineTo(ax,ay+dir*24); ctx.stroke(); ctx.beginPath(); ctx.moveTo(ax,ay+dir*32); ctx.lineTo(ax-6,ay+dir*22); ctx.lineTo(ax+6,ay+dir*22); ctx.closePath(); ctx.fill(); };
  [x0+34,x0+86].forEach(ax=>arrow(ax,y0-6,-1));
  [x0+34,x0+86].forEach(ax=>arrow(ax,y0+h+6,1));
  ctx.font='bold 16px Cambria'; ctx.textAlign='center'; ctx.fillStyle=CSS.slate;
