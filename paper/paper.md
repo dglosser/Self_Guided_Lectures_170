@@ -23,7 +23,7 @@ This repository provides ten interactive, self-guided lectures for an introducto
 
 # Statement of need
 
-Students often believe they understand a concept because they can follow an example solved in class. When they face a problem set or an exam, many find they cannot set the problem up on their own, and once it is set up they struggle to march through the steps of the solution. These lectures are an intermediary between fully solved examples and fully independent work. They teach the science and engineering concepts, and they also teach students how to organize their work and how to figure out the mechanics of setting up a solution. This follows the research on fading worked examples, in which support is withdrawn step by step as a learner moves from studying a solution to producing one [@renkl2002]. Related work found that this transition is strengthened further when students are prompted to explain their reasoning [@atkinson2003]. The response checkpoints in these lectures share the goal of keeping the student actively engaged at each stage of the solution, although they ask for a value rather than a written explanation.
+Students often believe they understand a concept because they can follow an example solved in class. When they face a problem set or an exam, many find they cannot set the problem up on their own, and once it is set up they struggle to march through the steps of the solution. These lectures are an intermediary between fully solved examples and fully independent work. They teach the science and engineering concepts, and they also teach students how to organize their work and how to figure out the mechanics of setting up a solution. This draws on the research on fading worked examples, in which support is withdrawn step by step as a learner moves from studying a solution to producing one [@renkl2002]. Related work found that this transition is strengthened further when students are prompted to explain their reasoning [@atkinson2003]. The response checkpoints in these lectures share the goal of keeping the student actively engaged at each stage of the solution, although they ask for a value rather than a written explanation.
 
 # Learning objectives
 
@@ -46,7 +46,7 @@ The ten lectures follow the order of a first course in materials science. Each o
 | 9s | Fracture toughness and critical flaw size | $K_{IC} = Y\sigma\sqrt{\pi a_c}$ |
 | 10s | Lever rule on the Cu–Ni phase diagram | $W_L = (C_\alpha - C_0)/(C_\alpha - C_L)$ |
 
-Notation largely follows @callister, and each lecture defines its symbols at every use, so a student who opens a lecture partway through is never left with an undefined quantity. A blank template in the repository lets instructors add lectures, and the index page rebuilds automatically when a new file is added.
+Notation largely follows @callister, and each lecture defines its symbols when they are introduced. A blank template in the repository lets instructors add lectures, and the index page rebuilds automatically when a new file is added.
 
 # Instructional design
 
@@ -54,7 +54,7 @@ Each lecture breaks one problem into a sequence of steps, some of which explain 
 
 Feedback on a wrong answer is graded. If the answer matches a common mistake, the feedback names that mistake. Any other wrong answer receives "Not quite" together with the relevant formula, setup or next move, but not the answer itself. After two incorrect attempts, a button appears that reveals the full solution for that step and lets the student move on. Feedback is therefore elaborated rather than a bare correct or incorrect signal, since explanatory feedback in computer-based environments has shown substantially larger effects than correctness-only feedback (0.49 vs 0.05) [@vanderkleij2015]. This combination of step-level checks, error-specific messages and help on request follows the design of Cognitive Tutors [@koedinger2007]. The reveal-after-two-attempts rule is a simple response to what those authors call the assistance dilemma: help given too early can short-circuit learning, while help withheld too long produces frustration and stalled progress.
 
-Because every problem is laid out as an explicit sequence of steps, the structure of the solution is visible to the student, not just its result. Working through the lectures repeatedly, students see the same pattern of identifying what is given, choosing the governing relationship, computing intermediate quantities and interpreting the result. This is the organizational skill the statement of need describes, and it carries over to problems the lectures do not cover.
+Because every problem is laid out as an explicit sequence of steps, the structure of the solution is visible to the student, not just its result. Working through the lectures repeatedly, students see the same pattern of identifying what is given, choosing the governing relationship, computing intermediate quantities and interpreting the result. This is the organizational skill the statement of need describes, and it is intended to carry over to problems the lectures do not cover.
 
 # Experience of use
 
