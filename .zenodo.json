@@ -1,0 +1,22 @@
+{
+  "title": "Self-Guided Lectures for Introductory Materials Science",
+  "upload_type": "lesson",
+  "description": "<p>Ten short, interactive lectures that walk students through worked problems in introductory materials science. Each one is a single web page. Students step through a problem with a live diagram, enter their own answers, and get feedback on common mistakes. Made for ENGR 170 Introduction to Materials Science and Engineering at Western Washington University.</p><p>Live site: <a href=\"https://dglosser.github.io/Self_Guided_Lectures_170/\">https://dglosser.github.io/Self_Guided_Lectures_170/</a></p><p>Lecture content is licensed CC BY 4.0. Code is licensed MIT. See LICENSE and LICENSE-CODE in the archive.</p>",
+  "creators": [
+    {
+      "name": "Glosser, Deborah",
+      "affiliation": "Western Washington University",
+      "orcid": "0000-0001-8085-5129"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "materials science",
+    "engineering education",
+    "open educational resources",
+    "worked examples",
+    "interactive learning"
+  ],
+  "language": "eng"
+}

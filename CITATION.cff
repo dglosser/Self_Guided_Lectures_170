@@ -7,6 +7,7 @@ authors:
     given-names: Deborah
     affiliation: "Western Washington University"
     orcid: "https://orcid.org/0000-0001-8085-5129"
+version: 1.0.0
 url: "https://dglosser.github.io/Self_Guided_Lectures_170/"
 repository-code: "https://github.com/dglosser/Self_Guided_Lectures_170"
 # Licenses: CC-BY-4.0 for lecture content (LICENSE), MIT for code (LICENSE-CODE).
