@@ -309,7 +309,7 @@ function checkZ(){ const raw=document.getElementById('ansZ').value; answers.Z=ra
  else { attempts.Z++;
    if(near(v,0.83,0.05)) feedback.Z={cls:'no',html:'Don\'t forget the <b>2</b> in the denominator: z = x/(2√(Dt)).'};
    else if(v>10) feedback.Z={cls:'no',html:'Take the <b>square root</b> of Dt first: √(Dt) = 6.0×10⁻⁴ m, then z = x/(2·√(Dt)).'};
-   else feedback.Z={cls:'no',html:'Not quite. z = (5.0×10⁻⁴)/(2·6.0×10⁻⁴) ≈ 0.417.'};
+   else feedback.Z={cls:'no',html:'Not quite. z = x / (2√(Dt)) = (5.0×10⁻⁴) / (2 × 6.0×10⁻⁴). Work out the bottom first.'};
  }
  applyStepState('Z'); draw(); }
 
@@ -319,7 +319,7 @@ function checkE(){ const raw=document.getElementById('ansE').value; answers.E=ra
  else { attempts.E++;
    if(near(v,0.4284,0.008)) feedback.E={cls:'no',html:'That\'s erf(0.40). Our z = 0.417 is a bit higher — interpolate toward the 0.45 row.'};
    else if(near(v,0.4755,0.008)) feedback.E={cls:'no',html:'That\'s erf(0.45). Our z = 0.417 is closer to 0.40 — interpolate between the two rows.'};
-   else feedback.E={cls:'no',html:'Not quite. Interpolate between erf(0.40)=0.4284 and erf(0.45)=0.4755 → ≈ 0.44.'};
+   else feedback.E={cls:'no',html:'Not quite. Find the gap between the two rows (0.4755 − 0.4284), multiply it by 0.34, then add that to 0.4284.'};
  }
  applyStepState('E'); }
 
@@ -329,7 +329,7 @@ function checkC(){ const raw=document.getElementById('ansC').value; answers.C=ra
  else { attempts.C++;
    if(near(v,0.555,0.03)) feedback.C={cls:'no',html:'You used erf z instead of (1 − erf z). The model has <b>1 − erf z</b> = 0.56.'};
    else if(near(v,0.445,0.03)) feedback.C={cls:'no',html:'You found (C<sub>s</sub>−C<sub>0</sub>)(1−erf z) but forgot to add <b>C<sub>0</sub></b> = 0.20.'};
-   else feedback.C={cls:'no',html:'Not quite. C<sub>x</sub> = 0.20 + (1.00−0.20)(1−0.44) = 0.64 wt%.'};
+   else feedback.C={cls:'no',html:'Not quite. C<sub>x</sub> = C<sub>0</sub> + (C<sub>s</sub> − C<sub>0</sub>)(1 − erf z). Multiply (1.00 − 0.20) by 0.56 first, then add 0.20.'};
  }
  applyStepState('C'); draw(); }
 

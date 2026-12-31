@@ -128,7 +128,7 @@ const stages=[
    <p>So the three numbers are <b>2, 1, 0</b>.</p>`},
  {html:`<h3>Part 3 &middot; Clear fractions &amp; enclose &mdash; your turn</h3>
    <ul class="defs">
-     <li>If the reciprocals aren't whole numbers, multiply them all up to the smallest integers. (Here they already are: 2, 1, 0.)</li>
+     <li>If the reciprocals aren't whole numbers, multiply them all up to the smallest integers.</li>
      <li>Write them in parentheses, no commas: (h k l).</li>
    </ul>
    <p>Enter the Miller indices of the plane:</p>
@@ -256,8 +256,8 @@ function checkHKL(){
  if(h===1&&k===2&&l===0){ feedback.HKL={cls:'no',html:'Check the order: the <b>x</b>-intercept gives <b>h</b>, y gives k, z gives l. Reciprocal of the x-intercept (1/2) is 2.'}; }
  else if(h===2&&k===1&&l===1){ feedback.HKL={cls:'no',html:'The plane is <b>parallel to z</b>, so it meets z at ∞ and 1/∞ = <b>0</b>, not 1.'}; }
  else if(h===1&&k===1&&l===0){ feedback.HKL={cls:'no',html:'Did you take the <b>reciprocal</b> of the x-intercept? 1 ÷ (1/2) = <b>2</b>, not 1.'}; }
- else if(k>0&&h===2*k&&l===0&&k>=2){ feedback.HKL={cls:'no',html:'Right ratio, wrong form. Miller indices are <b>reduced</b> to the smallest set of integers in the same ratio, so ('+h+' '+k+' 0) must be divided down to <b>(210)</b>.'}; }
- else { feedback.HKL={cls:'no',html:'Not quite. Reciprocals of the intercepts (1/2, 1, ∞) are (2, 1, 0).'}; }
+ else if(k>0&&h===2*k&&l===0&&k>=2){ feedback.HKL={cls:'no',html:'Right ratio, wrong form. Miller indices are <b>reduced</b> to the smallest set of integers in the same ratio, so ('+h+' '+k+' 0) must be divided by its largest common factor.'}; }
+ else { feedback.HKL={cls:'no',html:'Not quite. Take 1 ÷ each intercept (1/2, 1, ∞), keeping the order x, y, z.'}; }
  applyStepState('HKL');
 }
 function checkD(){

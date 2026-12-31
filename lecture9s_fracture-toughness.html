@@ -289,7 +289,7 @@ function checkR(){ const raw=document.getElementById('ansR').value; answers.R=ra
  if(near(v,0.08,0.006)){ solved.R=true; feedback.R={cls:'ok',html:'✓ Correct — 24 / 300 = <b>0.08 √m</b>. Click Next.'}; }
  else { attempts.R++;
    if(near(v,12.5,1)) feedback.R={cls:'no',html:'You flipped it. K<sub>IC</sub> goes on top: 24 / 300, not 300 / 24.'};
-   else feedback.R={cls:'no',html:'Not quite. K<sub>IC</sub>/(Yσ) = 24 / (1 × 300) = 0.08.'};
+   else feedback.R={cls:'no',html:'Not quite. Multiply Y by σ first (1 × 300), then divide K<sub>IC</sub> = 24 by the result.'};
  }
  applyStepState('R'); }
 
@@ -299,8 +299,8 @@ function checkA(){ const raw=document.getElementById('ansA').value; answers.A=ra
  else { attempts.A++;
    if(near(v,6.4,0.6)) feedback.A={cls:'no',html:'You skipped the 1/π. Divide the squared ratio by π: 0.0064/π.'};
    else if(near(v,25.5,2)) feedback.A={cls:'no',html:'Square the ratio first: (0.08)² = 0.0064, then divide by π.'};
-   else if(v>0&&v<0.05) feedback.A={cls:'no',html:'That\'s the value in meters (0.00204 m). Convert to mm: ×1000 → 2.0 mm.'};
-   else feedback.A={cls:'no',html:'Not quite. a_c = (1/π)(0.08)² = 0.00204 m = 2.0 mm.'};
+   else if(v>0&&v<0.05) feedback.A={cls:'no',html:'That\'s the value in meters. Multiply by 1000 to convert to mm.'};
+   else feedback.A={cls:'no',html:'Not quite. a_c = (1/π)(ratio)². Square your Part 1 ratio, divide by π, then multiply by 1000 to get mm.'};
  }
  applyStepState('A'); draw(); }
 
@@ -309,7 +309,7 @@ function checkB(){ const raw=document.getElementById('ansB').value; answers.B=ra
  if(near(v,0.5,0.08)){ solved.B=true; feedback.B={cls:'ok',html:'✓ Correct — (1/π)(24/600)² = 0.00051 m = <b>0.5 mm</b>. Now below the 1 mm flaw → fracture. Click Next.'}; }
  else { attempts.B++;
    if(near(v,2.0,0.2)) feedback.B={cls:'no',html:'Use the new stress: σ = 600, not 300. Doubling σ cuts a_c four-fold.'};
-   else feedback.B={cls:'no',html:'Not quite. a_c = (1/π)(24/600)² = 0.5 mm.'};
+   else feedback.B={cls:'no',html:'Not quite. a_c = (1/π)(24/600)². Divide first, square the result, divide by π, then multiply by 1000 to get mm.'};
  }
  applyStepState('B'); draw(); }
 

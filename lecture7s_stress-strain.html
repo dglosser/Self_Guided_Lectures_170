@@ -310,9 +310,9 @@ function checkE(){ const raw=document.getElementById('ansE').value; answers.E=ra
  if(isNaN(v)){ feedback.E={cls:'no',html:'Enter a number (in GPa).'}; applyStepState('E'); return; }
  if(near(v,100,6)){ solved.E=true; feedback.E={cls:'ok',html:'✓ Correct — slope = 200 MPa / 0.002 = 100,000 MPa = <b>100 GPa</b>. Click Next.'}; }
  else { attempts.E++;
-   if(near(v,100000,5000)) feedback.E={cls:'no',html:'That\'s the slope in MPa. Convert to GPa: divide by 1000 → 100 GPa.'};
+   if(near(v,100000,5000)) feedback.E={cls:'no',html:'That\'s the slope in MPa. Divide by 1000 to convert to GPa.'};
    else if(near(v,1000,100)) feedback.E={cls:'no',html:'Did you put strain in percent? Strain is a pure number: Δε = 0.002, not 0.2.'};
-   else feedback.E={cls:'no',html:'Not quite. E = Δσ/Δε = 200/0.002 = 100,000 MPa = 100 GPa.'};
+   else feedback.E={cls:'no',html:'Not quite. E = Δσ/Δε. Divide the change in stress between the two marked points by the change in strain, then convert MPa to GPa.'};
  }
  applyStepState('E'); draw(); }
 
@@ -322,7 +322,7 @@ function checkY(){ const raw=document.getElementById('ansY').value; answers.Y=ra
  else { attempts.Y++;
    if(near(v,320,12)) feedback.Y={cls:'no',html:'That\'s the proportional limit (end of the straight part). Yield is where the <b>offset line</b> crosses the curve.'};
    else if(near(v,450,15)) feedback.Y={cls:'no',html:'That\'s the peak (tensile strength). Yield is lower — where the offset line crosses.'};
-   else feedback.Y={cls:'no',html:'Not quite. Read the stress where the dashed offset line meets the curve ≈ 350 MPa.'};
+   else feedback.Y={cls:'no',html:'Not quite. Find where the dashed offset line meets the curve, then read straight across to the stress axis.'};
  }
  applyStepState('Y'); draw(); }
 
@@ -332,7 +332,7 @@ function checkU(){ const raw=document.getElementById('ansU').value; answers.U=ra
  else { attempts.U++;
    if(near(v,415,12)) feedback.U={cls:'no',html:'That\'s the stress at fracture. UTS is the <b>maximum</b> — the peak, which comes before fracture.'};
    else if(near(v,350,12)) feedback.U={cls:'no',html:'That\'s the yield strength. UTS is the top of the curve, higher up.'};
-   else feedback.U={cls:'no',html:'Not quite. UTS is the peak stress ≈ 450 MPa.'};
+   else feedback.U={cls:'no',html:'Not quite. Find the highest point on the curve, then read straight across to the stress axis.'};
  }
  applyStepState('U'); draw(); }
 
@@ -340,9 +340,9 @@ function checkD(){ const raw=document.getElementById('ansD').value; answers.D=ra
  if(isNaN(v)){ feedback.D={cls:'no',html:'Enter a number (in %).'}; applyStepState('D'); return; }
  if(near(v,16,1.5)){ solved.D=true; feedback.D={cls:'ok',html:'✓ Correct — fracture strain 0.16 × 100 = <b>16%</b>. Click Next.'}; }
  else { attempts.D++;
-   if(near(v,0.16,0.03)) feedback.D={cls:'no',html:'That\'s the strain itself. Multiply by 100 to get percent: 0.16 → 16%.'};
+   if(near(v,0.16,0.03)) feedback.D={cls:'no',html:'That\'s the strain itself. Multiply by 100 to get percent.'};
    else if(near(v,12,1.5)) feedback.D={cls:'no',html:'That\'s the strain at the peak. Ductility uses the strain at <b>fracture</b> (the very end).'};
-   else feedback.D={cls:'no',html:'Not quite. %EL = 0.16 × 100 = 16%.'};
+   else feedback.D={cls:'no',html:'Not quite. %EL = strain at fracture × 100. Read the strain where the curve ends.'};
  }
  applyStepState('D'); draw(); }
 

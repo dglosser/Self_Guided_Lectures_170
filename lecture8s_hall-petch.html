@@ -292,7 +292,7 @@ function checkK(){ const raw=document.getElementById('ansK').value; answers.K=ra
  else { attempts.K++;
    if(near(v,0.1,0.05)) feedback.K={cls:'no',html:'You inverted it. Slope = rise/run = Δσ_y / Δ(d^−1/2), not the other way around.'};
    else if(near(v,20,2)||near(v,30,2)) feedback.K={cls:'no',html:'That\'s σ_y/d^−1/2 at one point. Slope uses the <b>change</b> between the two points.'};
-   else feedback.K={cls:'no',html:'Not quite. k_y = (200−150)/(10−5) = 10.'};
+   else feedback.K={cls:'no',html:'Not quite. k_y = Δσ_y / Δ(d^−1/2). Divide the change in strength (200 − 150) by the change in d^−1/2 (10 − 5).'};
  }
  applyStepState('K'); draw(); }
 
@@ -302,7 +302,7 @@ function checkS(){ const raw=document.getElementById('ansS').value; answers.S=ra
  else { attempts.S++;
    if(near(v,200,10)) feedback.S={cls:'no',html:'You added instead of subtracting. σ_0 = σ_y − k_y·d^−1/2 = 150 − 50.'};
    else if(near(v,150,8)||near(v,200,8)) feedback.S={cls:'no',html:'That\'s a measured σ_y. σ_0 is the intercept — subtract the k_y·d^−1/2 term.'};
-   else feedback.S={cls:'no',html:'Not quite. σ_0 = 150 − (10)(5) = 100 MPa.'};
+   else feedback.S={cls:'no',html:'Not quite. σ_0 = σ_y − k_y·d^−1/2. Multiply k_y by 5 first, then subtract that from 150.'};
  }
  applyStepState('S'); draw(); }
 
@@ -310,9 +310,9 @@ function checkX(){ const raw=document.getElementById('ansX').value; answers.X=ra
  if(isNaN(v)){ feedback.X={cls:'no',html:'Enter a number.'}; applyStepState('X'); return; }
  if(near(v,20,1)){ solved.X=true; feedback.X={cls:'ok',html:'✓ Correct — 1/√0.0025 = 1/0.05 = <b>20 mm^(−1/2)</b>. Click Next.'}; }
  else { attempts.X++;
-   if(near(v,0.05,0.02)) feedback.X={cls:'no',html:'That\'s √d. You need <b>1 over</b> that: 1/0.05 = 20.'};
+   if(near(v,0.05,0.02)) feedback.X={cls:'no',html:'That\'s √d. You need <b>1 over</b> that: 1/0.05.'};
    else if(near(v,400,20)) feedback.X={cls:'no',html:'That\'s 1/d. You need 1/√d — take the square root first: √0.0025 = 0.05.'};
-   else feedback.X={cls:'no',html:'Not quite. d^−1/2 = 1/√0.0025 = 1/0.05 = 20.'};
+   else feedback.X={cls:'no',html:'Not quite. d^−1/2 = 1/√d. Take the square root of 0.0025 first, then divide 1 by the result.'};
  }
  applyStepState('X'); draw(); }
 
@@ -320,8 +320,8 @@ function checkP(){ const raw=document.getElementById('ansP').value; answers.P=ra
  if(isNaN(v)){ feedback.P={cls:'no',html:'Enter a number (MPa).'}; applyStepState('P'); return; }
  if(near(v,300,12)){ solved.P=true; feedback.P={cls:'ok',html:'✓ Correct — 100 + (10)(20) = <b>300 MPa</b>. Click Next.'}; }
  else { attempts.P++;
-   if(near(v,200,12)) feedback.P={cls:'no',html:'You left out σ_0. Add the intercept: 100 + (10)(20) = 300.'};
-   else feedback.P={cls:'no',html:'Not quite. σ_y = 100 + (10)(20) = 300 MPa.'};
+   if(near(v,200,12)) feedback.P={cls:'no',html:'You left out σ_0. Add the intercept, 100 MPa, to k_y·d^−1/2.'};
+   else feedback.P={cls:'no',html:'Not quite. σ_y = σ_0 + k_y·d^−1/2. Multiply 10 by 20 first, then add σ_0.'};
  }
  applyStepState('P'); draw(); }
 
