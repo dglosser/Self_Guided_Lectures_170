@@ -9,21 +9,21 @@ engineering (MSE) course. For the technical side of the repo, see
 The lectures follow the order of a standard introductory course: bonding,
 structure, defects, diffusion, mechanical behavior, then phase diagrams. Each one
 stands alone, so you can skip or reorder them. The last column gives the matching
-chapter in Callister and Rethwisch, *Materials Science and Engineering: An
-Introduction*, 10th edition.
+chapter in Callister and Rethwisch, *Fundamentals of Materials Science and
+Engineering: An Integrated Approach*, 5th edition.
 
 | Order | No. | Lecture | Topic | Textbook |
 | --- | --- | --- | --- | --- |
 | 1 | 2s | [The Bond-Energy Curve](https://dglosser.github.io/Self_Guided_Lectures_170/bond-energy-solver.html) | Atomic bonding | Ch. 2 |
 | 2 | 3s | [Theoretical Density](https://dglosser.github.io/Self_Guided_Lectures_170/lecture3s_density-solver.html) | Crystal structure | Ch. 3 |
 | 3 | 3bs | [Miller Indices](https://dglosser.github.io/Self_Guided_Lectures_170/lecture3bs_miller-planes.html) | Crystal planes | Ch. 3 |
-| 4 | 4s | [Molecular Weight of a Polymer](https://dglosser.github.io/Self_Guided_Lectures_170/lecture4s_molecular-weight.html) | Polymers | Ch. 14 |
-| 5 | 5s | [Equilibrium Vacancy Concentration](https://dglosser.github.io/Self_Guided_Lectures_170/lecture5s_vacancy-concentration.html) | Point defects | Ch. 4 |
-| 6 | 6s | [Carburizing](https://dglosser.github.io/Self_Guided_Lectures_170/lecture6s_carburizing.html) | Diffusion | Ch. 5 |
-| 7 | 7s | [Reading a Stress–Strain Curve](https://dglosser.github.io/Self_Guided_Lectures_170/lecture7s_stress-strain.html) | Mechanical properties | Ch. 6 |
-| 8 | 8s | [Hall–Petch](https://dglosser.github.io/Self_Guided_Lectures_170/lecture8s_hall-petch.html) | Strengthening | Ch. 7 |
-| 9 | 9s | [Fracture Toughness and Critical Crack Size](https://dglosser.github.io/Self_Guided_Lectures_170/lecture9s_fracture-toughness.html) | Failure | Ch. 8 |
-| 10 | 10s | [The Lever Rule](https://dglosser.github.io/Self_Guided_Lectures_170/lecture10s_lever-rule.html) | Phase diagrams | Ch. 9 |
+| 4 | 4s | [Molecular Weight of a Polymer](https://dglosser.github.io/Self_Guided_Lectures_170/lecture4s_molecular-weight.html) | Polymers | Ch. 4 |
+| 5 | 5s | [Equilibrium Vacancy Concentration](https://dglosser.github.io/Self_Guided_Lectures_170/lecture5s_vacancy-concentration.html) | Point defects | Ch. 5 |
+| 6 | 6s | [Carburizing](https://dglosser.github.io/Self_Guided_Lectures_170/lecture6s_carburizing.html) | Diffusion | Ch. 6 |
+| 7 | 7s | [Reading a Stress–Strain Curve](https://dglosser.github.io/Self_Guided_Lectures_170/lecture7s_stress-strain.html) | Mechanical properties | Ch. 7 |
+| 8 | 8s | [Hall–Petch](https://dglosser.github.io/Self_Guided_Lectures_170/lecture8s_hall-petch.html) | Strengthening | Ch. 8 |
+| 9 | 9s | [Fracture Toughness and Critical Crack Size](https://dglosser.github.io/Self_Guided_Lectures_170/lecture9s_fracture-toughness.html) | Failure | Ch. 9 |
+| 10 | 10s | [The Lever Rule](https://dglosser.github.io/Self_Guided_Lectures_170/lecture10s_lever-rule.html) | Phase diagrams | Ch. 10 |
 
 The site index sorts by number and letters, so it lists 3bs above 3s. In a
 course, 3s comes first.
