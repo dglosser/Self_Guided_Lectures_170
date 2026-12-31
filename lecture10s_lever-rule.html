@@ -329,7 +329,7 @@ function checkR(){ const raw=document.getElementById('ansR').value; answers.R=ra
    if(near(v,35,1)) feedback.R={cls:'no',html:'That is C₀, the overall alloy. C<sub>L</sub> is the <b>left</b> end of the tie line (on the liquidus).'};
    else if(near(v,43,1)) feedback.R={cls:'no',html:'That is C<sub>α</sub>, the <b>solidus</b> (right) end — the solid composition. C<sub>L</sub> is the left (liquid) end.'};
    else if(v>100) feedback.R={cls:'no',html:'Read the <b>composition</b> (horizontal axis, wt% Ni), not the temperature.'};
-   else feedback.R={cls:'no',html:'Not quite. Read the left (liquidus) end of the tie line off the axis ≈ 32 wt% Ni.'};
+   else feedback.R={cls:'no',html:'Not quite. Follow the drop-line from the left (liquidus) end of the tie line straight down to the composition axis.'};
  }
  applyStepState('R'); draw(); }
 
@@ -341,8 +341,8 @@ function checkL(){ const raw=document.getElementById('ansL').value; answers.L=ra
    if(near(v,0.273,0.03)) feedback.L={cls:'no',html:'That is the <b>near</b> arm. The fraction of <b>liquid</b> uses the <b>far</b> (solid-side) arm: (C<sub>α</sub> − C₀) = 43 − 35.'};
    else if(near(v,0.375,0.03)) feedback.L={cls:'no',html:'You divided one arm by the <b>other</b> arm. The denominator is the <b>whole tie line</b> C<sub>α</sub> − C<sub>L</sub> = 11, not the near arm: 8/11, not 3/8.'};
    else if(near(v,0.50,0.03)) feedback.L={cls:'no',html:'C₀ is not at the midpoint of the tie line. Use (C<sub>α</sub> − C₀)/(C<sub>α</sub> − C<sub>L</sub>) = 8/11.'};
-   else if(v>1.5) feedback.L={cls:'no',html:'Give a <b>fraction</b> (0–1): divide the arm by the tie-line length 11. (8/11 = 0.727, not 8 or 73.)'};
-   else feedback.L={cls:'no',html:'Not quite. W<sub>L</sub> = (43 − 35)/(43 − 32) = 8/11 = 0.727.'};
+   else if(v>1.5) feedback.L={cls:'no',html:'Give a <b>fraction</b> (0–1): divide the far arm by the tie-line length 11. Do not enter the arm length or a percent.'};
+   else feedback.L={cls:'no',html:'Not quite. Divide the far arm (43 − 35) by the whole tie line (43 − 32).'};
  }
  applyStepState('L'); draw(); }
 
@@ -352,8 +352,8 @@ function checkA(){ const raw=document.getElementById('ansA').value; answers.A=ra
  if(near(v,0.273,0.03)){ solved.A=true; feedback.A={cls:'ok',html:'✓ Correct — (35 − 32)/11 = <b>0.273</b>: 27% solid. And 0.727 + 0.273 = 1. Click Next.'}; }
  else { attempts.A++;
    if(near(v,0.727,0.03)) feedback.A={cls:'no',html:'That is W<sub>L</sub> (the far arm). The fraction of <b>solid</b> uses the <b>near</b> arm: (C₀ − C<sub>L</sub>) = 35 − 32.'};
-   else if(v>1.5) feedback.A={cls:'no',html:'Give a <b>fraction</b> (0–1): divide the arm by the tie-line length 11. (3/11 = 0.273.)'};
-   else feedback.A={cls:'no',html:'Not quite. W<sub>α</sub> = (35 − 32)/11 = 0.273 (or 1 − 0.727).'};
+   else if(v>1.5) feedback.A={cls:'no',html:'Give a <b>fraction</b> (0–1): divide the near arm by the tie-line length 11. Do not enter the arm length or a percent.'};
+   else feedback.A={cls:'no',html:'Not quite. Divide the near arm (35 − 32) by the whole tie line (43 − 32), or take 1 − W<sub>L</sub>.'};
  }
  applyStepState('A'); draw(); }
 

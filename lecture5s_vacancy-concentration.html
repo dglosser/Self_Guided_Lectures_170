@@ -312,7 +312,7 @@ function checkN(){ const raw=document.getElementById('ansN').value; answers.N=ra
  if(near(v,8.0,0.3)){ solved.N=true; feedback.N={cls:'ok',html:'✓ Correct — N = (6.022×10²³)(8.4)/63.5 = <b>8.0×10²² atoms/cm³</b>. Click Next.'}; }
  else { attempts.N++;
    if(near(v,0.95,0.15)) feedback.N={cls:'no',html:'You left out the density. N = N<sub>A</sub> · <b>ρ</b> / A, and ρ = 8.4.'};
-   else feedback.N={cls:'no',html:'Not quite. N = (6.022×10²³)(8.4)/63.5 ≈ 8.0×10²².'};
+   else feedback.N={cls:'no',html:'Not quite. N = N<sub>A</sub>·ρ / A = (6.022×10²³)(8.4)/63.5. Enter the number in front of ×10²².'};
  }
  applyStepState('N'); draw(); }
 
@@ -321,7 +321,7 @@ function checkX(){ const raw=document.getElementById('ansX').value; answers.X=ra
  if(near(v,8.2,0.25)){ solved.X=true; feedback.X={cls:'ok',html:'✓ Correct — 0.90 / 0.110 = <b>8.2</b>. Click Next.'}; }
  else { attempts.X++;
    if(near(v,10.4,0.4)) feedback.X={cls:'no',html:'You used T in °C. kT must use kelvin: kT = k(1273) = 0.110 eV.'};
-   else feedback.X={cls:'no',html:'Not quite. Q<sub>v</sub>/kT = 0.90 / 0.110 ≈ 8.2.'};
+   else feedback.X={cls:'no',html:'Not quite. Divide Q<sub>v</sub> = 0.90 eV by kT = 0.110 eV.'};
  }
  applyStepState('X'); draw(); }
 
@@ -330,7 +330,7 @@ function checkR(){ const raw=document.getElementById('ansR').value; answers.R=ra
  if(near(v,2.7,0.3)){ solved.R=true; feedback.R={cls:'ok',html:'✓ Correct — exp(−8.2) = <b>2.7×10⁻⁴</b>. Click Next.'}; }
  else { attempts.R++;
    if(v>100) feedback.R={cls:'no',html:'Check the sign of the exponent: it\'s exp(<b>−</b>8.2), a number smaller than 1.'};
-   else feedback.R={cls:'no',html:'Not quite. exp(−8.2) ≈ 2.7×10⁻⁴.'};
+   else feedback.R={cls:'no',html:'Not quite. Raise e to the power −8.2 (the e<sup>x</sup> key on a calculator), then enter the number in front of ×10⁻⁴.'};
  }
  applyStepState('R'); draw(); }
 
@@ -339,7 +339,7 @@ function checkNv(){ const raw=document.getElementById('ansNv').value; answers.Nv
  if(near(v,2.2,0.25)){ solved.Nv=true; feedback.Nv={cls:'ok',html:'✓ Correct — (8.0×10²²)(2.7×10⁻⁴) = <b>2.2×10¹⁹ vacancies/cm³</b>. Click Next.'}; }
  else { attempts.Nv++;
    if(near(v,8.0,0.4)) feedback.Nv={cls:'no',html:'That\'s N. Multiply N by the fraction N<sub>v</sub>/N = 2.7×10⁻⁴.'};
-   else feedback.Nv={cls:'no',html:'Not quite. N<sub>v</sub> = (8.0×10²²)(2.7×10⁻⁴) ≈ 2.2×10¹⁹.'};
+   else feedback.Nv={cls:'no',html:'Not quite. Multiply the site density by the vacancy fraction: (8.0×10²²)(2.7×10⁻⁴). Enter the number in front of ×10¹⁹.'};
  }
  applyStepState('Nv'); draw(); }
 
