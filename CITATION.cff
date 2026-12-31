@@ -8,6 +8,8 @@ authors:
     affiliation: "Western Washington University"
     orcid: "https://orcid.org/0000-0001-8085-5129"
 version: 1.0.0
+date-released: 2026-12-31
+doi: 10.5281/zenodo.25842766
 url: "https://dglosser.github.io/Self_Guided_Lectures_170/"
 repository-code: "https://github.com/dglosser/Self_Guided_Lectures_170"
 # Licenses: CC-BY-4.0 for lecture content (LICENSE), MIT for code (LICENSE-CODE).

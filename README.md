@@ -1,5 +1,7 @@
 # Self-Guided Lectures for Introductory Materials Science
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842766.svg)](https://doi.org/10.5281/zenodo.25842766)
+
 This repo consists of ten short, interactive lectures that walk students through worked problems in
 introductory materials science. Each one is a single web page. Students step
 through a problem with a live diagram, enter their own answers, and get feedback
@@ -61,7 +63,7 @@ Citation details are in [CITATION.cff](CITATION.cff). On GitHub, the
 **Cite this repository** button generates APA and BibTeX entries from that file.
 
 > Glosser, D. (2026). *Self-Guided Lectures for Introductory Materials Science*
-> [Open educational resource]. https://github.com/dglosser/Self_Guided_Lectures_170
+> [Open educational resource]. Zenodo. https://doi.org/10.5281/zenodo.25842766
 
 ## License
 
